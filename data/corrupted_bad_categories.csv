@@ -1,0 +1,11 @@
+# Stars F21 - deliberately damaged file: unexpected values for set categories
+# Condition, the type token, the record diameter and the autograph flag are all
+# closed sets, so a value outside them is reported rather than mapped onto the
+# nearest sensible option.
+memorabilia,MEM-401,Nirav Bhatt,EXCELLENT,1500,1920,1960,Harish Solanki,chess grandmaster,playing cards,false
+vinyl,VNL-401,Dhruv Trivedi,MINT,2400,1965,1969,Monsoon Ragas,Pandit Vasant R. Desai,classical,13
+clock,CLK-401,Riddhi Mehta,MINT,900,1912,1940,carriage clock,brass,true
+memorabilia,MEM-402,Bhavna Patel,MINT,3300,1958,1940,Devang Joshi,badminton player,racket,false
+memorabilia,MEM-403,Riddhi Mehta,MINT,900,1912,1940,Nalini Shah,theatre actor,prompt book,maybe
+vinyl,VNL-402,Anjali Parmar,Restored,780,1958,1964,Midnight in Ahmedabad,The Sabarmati Three,jazz,10
+toy,TOY-401,Mehul Shah,MINT,1750,1960,1970,card,team set,Stadium Stars

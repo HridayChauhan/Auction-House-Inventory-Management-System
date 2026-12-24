@@ -1,0 +1,16 @@
+# Stars F21 - deliberately damaged file: everything at once
+# Six good records and six bad ones, in the order a real spreadsheet tends to
+# produce them. Expected behaviour: six items load, six problems are listed,
+# and the good records after a bad one are still read.
+memorabilia,MEM-501,Hetal Modi,MINT,18500,1955,1965,Kiran M. Patel,cricketer,cricket bat,true
+memorabilia,MEM-502,Jayesh Desai,EXCELLENT,4200,1948,1962,Vasant R. Desai,classical vocalist,harmonium,false
+toy,TOY-501,Krupa Joshi,MINT,450,1940,1955,figurine,clay dancer,
+toy,TOY-502,Nirav Bhatt,MINT,2600,1968,1978,card
+vinyl,VNL-501,Ketan Vyas,MINT,2400,1965,1969,Monsoon Ragas,Pandit Vasant R. Desai,classical,12
+vinyl,VNL-502,Anjali Parmar,RESTORED,seven hundred,1958,1964,Midnight in Ahmedabad,The Sabarmati Three,jazz,10
+sculpture,SCU-501,Saurabh Chauhan,MINT,7600,1905,1925,seated musician,terracotta,31
+sculpture,SCU-502,Falguni Nayak,MINT,21000,1790,1750,horse and rider,brass,55
+memorabilia,MEM-503,Mehul Shah,MINT,7400,1972,1980,Rasik Bhatt,film director,annotated script page,true
+memorabilia,MEM-504,Riddhi Mehta,NEEDS_RESTORING,900,1912,1940,Nalini Shah,theatre actor,prompt book,sometimes
+vinyl,VNL-503,Tushar Gandhi,NEEDS_RESTORING,320,1951,1961,Evening Ghazals,Ustad Imran Bakshi,ghazal,10
+poster,POS-501,Pooja Solanki,MINT,980,1975,1979,film poster,paper,true

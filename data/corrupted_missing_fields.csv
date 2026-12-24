@@ -1,0 +1,10 @@
+# Stars F21 - deliberately damaged file: missing fields
+# Every line here is short of the fields its type needs, or has an empty one.
+# Expected behaviour: each bad line is flagged, nothing is repaired, and the
+# two good lines below are still loaded.
+memorabilia,MEM-201,Hetal Modi,MINT,18500,1955,1965,Kiran M. Patel,cricketer
+toy,TOY-201,Jayesh Desai,MINT
+sculpture,SCU-201,Ketan Vyas,MINT,45000,1620,1640,bust of a nobleman,bronze,
+vinyl,VNL-201,Ketan Vyas,MINT,2400,1965,1969
+memorabilia,MEM-202,Krupa Joshi,MINT,9750,1935,1975,Bhavini Trivedi,Kathak dancer,stage costume,true
+toy,TOY-202,Nirav Bhatt,MINT,2600,1968,1978,card,rookie trading card,Stadium Stars

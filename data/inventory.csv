@@ -1,0 +1,39 @@
+# Stars F21 - sample inventory for OCP auction house
+# 28 items across the four collectible types handled by this prototype.
+#
+# Column layout
+#   common      : type,id,owner,condition,startingPrice,lowYear,highYear
+#   memorabilia : personalityName,occupation,objectType,autographed
+#   vinyl       : albumName,artist,genre,diameterInches
+#   toy         : toyType,name,collection
+#   sculpture   : subject,material,heightCm
+#
+# Condition must be one of MINT, RESTORED, NEEDS_RESTORING.
+memorabilia,MEM-001,Hetal Shah,MINT,18500,1955,1965,Kiran M. Patel,cricketer,cricket bat,true
+memorabilia,MEM-002,Jayesh Desai,RESTORED,4200,1948,1962,Vasant R. Desai,classical vocalist,harmonium,false
+memorabilia,MEM-003,Krupa Joshi,MINT,9750,1935,1975,Bhavini Trivedi,Kathak dancer,stage costume,true
+memorabilia,MEM-004,Nirav Bhatt,NEEDS_RESTORING,1500,1920,1960,Harish Solanki,chess grandmaster,playing cards,false
+memorabilia,MEM-005,Dhruv Trivedi,MINT,26000,1968,1972,Manisha Vyas,playback singer,microphone,true
+memorabilia,MEM-006,Bhavna Patel,RESTORED,3300,1940,1958,Devang Joshi,badminton player,racket,false
+memorabilia,MEM-007,Mehul Shah,MINT,7400,1972,1980,Rasik Bhatt,film director,annotated script page,true
+memorabilia,MEM-008,Riddhi Mehta,NEEDS_RESTORING,900,1912,1940,Nalini Shah,theatre actor,prompt book,false
+vinyl,VNL-001,Ketan Vyas,MINT,2400,1965,1969,Monsoon Ragas,Pandit Vasant R. Desai,classical,12
+vinyl,VNL-002,Anjali Parmar,RESTORED,780,1958,1964,Midnight in Ahmedabad,The Sabarmati Three,jazz,10
+vinyl,VNL-003,Saurabh Chauhan,MINT,1450,1971,1976,Blue City Nights,Meera and the Minstrels,folk,12
+vinyl,VNL-004,Falguni Nayak,MINT,5600,1962,1968,Coastal Highway,Bombay Electric,rock,12
+vinyl,VNL-005,Tushar Gandhi,NEEDS_RESTORING,320,1951,1961,Evening Ghazals,Ustad Imran Bakshi,ghazal,10
+vinyl,VNL-006,Pooja Solanki,MINT,980,1975,1979,Paper Boats,Solanki Sisters,folk,7
+vinyl,VNL-007,Hetal Modi,MINT,3100,1969,1974,Second Monsoon,Pandit Vasant R. Desai,classical,12
+toy,TOY-001,Jayesh Desai,MINT,1200,1955,1965,car,die-cast roadster,Highway Classics
+toy,TOY-002,Krupa Joshi,RESTORED,450,1940,1955,figurine,clay dancer,
+toy,TOY-003,Nirav Bhatt,MINT,2600,1968,1978,card,rookie trading card,Stadium Stars
+toy,TOY-004,Dhruv Trivedi,MINT,890,1972,1982,figurine,tin robot,Future Machines
+toy,TOY-005,Bhavna Patel,NEEDS_RESTORING,300,1935,1950,car,pressed steel coupe,Highway Classics
+toy,TOY-006,Mehul Shah,MINT,1750,1960,1970,card,team set,Stadium Stars
+toy,TOY-007,Riddhi Mehta,MINT,640,1978,1986,figurine,carved elephant,
+sculpture,SCU-001,Ketan Vyas,MINT,45000,1620,1640,bust of a nobleman,bronze,42.5
+sculpture,SCU-002,Anjali Parmar,RESTORED,12800,1780,1810,dancing girl,marble,68
+sculpture,SCU-003,Saurabh Chauhan,MINT,7600,1905,1925,seated musician,terracotta,31
+sculpture,SCU-004,Falguni Nayak,MINT,21000,1750,1790,horse and rider,brass,55
+sculpture,SCU-005,Tushar Gandhi,NEEDS_RESTORING,3400,1855,1900,temple guardian,granite,120
+sculpture,SCU-006,Pooja Solanki,RESTORED,9800,1880,1895,portrait medallion,plaster,18.5

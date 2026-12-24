@@ -1,0 +1,10 @@
+# Stars F21 - deliberately damaged file: text where numbers are expected
+# Expected behaviour: the price, year and height fields are rejected with a
+# message naming the field and quoting what was found.
+vinyl,VNL-301,Ketan Vyas,MINT,twelve thousand,1965,1969,Monsoon Ragas,Pandit Vasant R. Desai,classical,12
+sculpture,SCU-301,Anjali Parmar,RESTORED,12800,MCMXX,1810,dancing girl,marble,68
+toy,TOY-301,Krupa Joshi,MINT,-450,1940,1955,figurine,clay dancer,
+memorabilia,MEM-301,Hetal Modi,MINT,18500,1955,1965.5,Kiran M. Patel,cricketer,cricket bat,true
+sculpture,SCU-302,Saurabh Chauhan,MINT,7600,1905,1925,seated musician,terracotta,tall
+memorabilia,MEM-302,Jayesh Desai,RESTORED,4200,1948,1962,Vasant R. Desai,classical vocalist,harmonium,false
+toy,TOY-302,Dhruv Trivedi,MINT,890,1972,1982,figurine,tin robot,Future Machines

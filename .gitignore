@@ -1,0 +1,24 @@
+# Build output
+target/
+build/
+build-test/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Compiled classes
+*.class
+
+# Generated reports and exports
+output/
+statistics_summary.txt
+inventory_updated.csv
+inventory_sorted.csv
+
+# OS noise
+.DS_Store
+Thumbs.db
