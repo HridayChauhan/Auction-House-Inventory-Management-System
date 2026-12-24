@@ -1,4 +1,4 @@
-# Stars F21
+# Auction House Inventory Management System
 
 An inventory and auction preparation system for OCP, an auction house that deals in collectibles.
 Built for the F20-21SF Software Engineering Foundations coursework, stages 1 to 4.
